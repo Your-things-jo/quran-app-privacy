@@ -13,6 +13,7 @@
       --primary: #0f5132;
       --border: #e2e6ec;
       --note-bg: #f0f7f4;
+      --meta-bg: #f9fafb;
     }
     * { box-sizing: border-box; }
     body {
@@ -38,7 +39,7 @@
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
-      margin-bottom: 12px;
+      margin-bottom: 18px;
     }
     .lang-btn {
       background: var(--primary);
@@ -58,12 +59,31 @@
       font-size: 1.7rem;
       color: var(--primary);
     }
-    .updated {
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin: 10px 0 24px;
-      padding-bottom: 16px;
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 16px 0 24px;
+      padding-bottom: 20px;
       border-bottom: 1px solid var(--border);
+    }
+    .meta-card {
+      background: var(--meta-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .meta-label {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .meta-value {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+      word-break: break-word;
     }
     h2 {
       margin-top: 26px;
@@ -112,10 +132,23 @@
 
     <!-- النسخة العربية -->
     <section id="content-ar" lang="ar" dir="rtl">
-      <div class="updated">تطبيق: <strong>ياسمينا - قران بدون انترنت</strong> &nbsp;|&nbsp; آخر تحديث: ديسمبر 2026</div>
+      <div class="meta-grid">
+        <div class="meta-card">
+          <span class="meta-label">اسم التطبيق</span>
+          <span class="meta-value">ياسمينا - قران بدون انترنت</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">البريد الإلكتروني للتواصل</span>
+          <span class="meta-value"><a href="mailto:maimonaasaad5@gmail.com">maimonaasaad5@gmail.com</a></span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">تاريخ السريان / آخر تحديث</span>
+          <span class="meta-value">ديسمبر 2026</span>
+        </div>
+      </div>
 
       <p>
-        نحن في تطبيق <strong>ياسمينا - قران بدون انترنت</strong> نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. توضح سياسة الخصوصية هذه كيفية تعامل التطبيق مع المعلومات عند استخدام خدمات تلاوة القرآن الكريم وميزة المساعد الذكي، وذلك بما يتوافق مع متطلبات متجري <strong>Apple App Store</strong> و<strong>Google Play</strong> لعام 2026.
+        نحن في تطبيق <strong>ياسمينا - قران بدون انترنت</strong> نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. توضح سياسة الخصوصية هذه كيفية تعامل التطبيق مع المعلومات عند استخدام خدمات تلاوة القرآن الكريم وميزة المساعد الذكي، وذلك بما يتوافق مع متطلبات متجري <strong>Google Play</strong> و<strong>Apple App Store</strong> لعام 2026.
       </p>
 
       <h2>1. المعلومات التي نجمعها ونعالجها</h2>
@@ -177,10 +210,23 @@
 
     <!-- النسخة الإنجليزية -->
     <section id="content-en" class="hidden" lang="en" dir="ltr">
-      <div class="updated">App: <strong>Yasmina - Quran Offline</strong> &nbsp;|&nbsp; Last updated: December 2026</div>
+      <div class="meta-grid">
+        <div class="meta-card">
+          <span class="meta-label">Application Name</span>
+          <span class="meta-value">ياسمينا - قران بدون انترنت (Yasmina - Quran Offline)</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Contact Email</span>
+          <span class="meta-value"><a href="mailto:maimonaasaad5@gmail.com">maimonaasaad5@gmail.com</a></span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Effective Date / Last Updated</span>
+          <span class="meta-value">December 2026</span>
+        </div>
+      </div>
 
       <p>
-        At <strong>Yasmina - Quran Offline</strong>, we respect your privacy and are committed to protecting your information. This Privacy Policy explains how the app handles data when you use Quran recitation features and the AI assistant, in alignment with <strong>Apple App Store</strong> and <strong>Google Play</strong> requirements for 2026.
+        At <strong>ياسمينا - قران بدون انترنت (Yasmina - Quran Offline)</strong>, we respect your privacy and are committed to protecting your information. This Privacy Policy explains how the app handles data when you use Quran recitation features and the AI assistant, in alignment with <strong>Google Play</strong> and <strong>Apple App Store</strong> requirements for 2026.
       </p>
 
       <h2>1. Information We Collect and Process</h2>
@@ -236,7 +282,7 @@
       </p>
 
       <footer>
-        &copy; 2026 Yasmina - Quran Offline. All rights reserved.
+        &copy; 2026 ياسمينا - قران بدون انترنت (Yasmina - Quran Offline). All rights reserved.
       </footer>
     </section>
   </main>
@@ -254,14 +300,14 @@
         enSec.classList.remove("hidden");
         document.documentElement.lang = "en";
         document.documentElement.dir = "ltr";
-        titleEl.textContent = "Privacy Policy - Yasmina - Quran Offline";
+        titleEl.textContent = "Privacy Policy";
         btnEl.textContent = "العربية";
       } else {
         enSec.classList.add("hidden");
         arSec.classList.remove("hidden");
         document.documentElement.lang = "ar";
         document.documentElement.dir = "rtl";
-        titleEl.textContent = "سياسة الخصوصية - ياسمينا - قران بدون انترنت";
+        titleEl.textContent = "سياسة الخصوصية";
         btnEl.textContent = "English";
       }
     }
